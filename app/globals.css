@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-urbanist: 'Urbanist', sans-serif;
+  }
+
+  * {
+    @apply border-grey-15;
+  }
+
+  body {
+    @apply bg-grey-08 text-white font-urbanist antialiased;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
