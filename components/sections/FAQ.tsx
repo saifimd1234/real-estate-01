@@ -46,7 +46,7 @@ export function FAQ() {
               href="/faq"
               className="w-fit px-5 py-3.5 bg-grey-10 border border-grey-15 rounded-[10px] text-white text-base lg:text-lg font-medium hover:bg-grey-15 transition-colors whitespace-nowrap flex-shrink-0"
             >
-              View All FAQ's
+              View All FAQ&apos;s
             </Link>
           </ScrollTriggerAnimation>
         </div>

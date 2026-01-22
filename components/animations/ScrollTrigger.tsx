@@ -100,7 +100,7 @@ export function ScrollTriggerAnimation({
     return () => {
       ScrollTrigger.getAll().forEach((trigger) => trigger.kill());
     };
-  }, [animation]);
+  }, [animation, delay]);
 
   return (
     <div ref={ref} className={className}>

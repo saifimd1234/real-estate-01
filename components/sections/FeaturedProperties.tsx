@@ -52,7 +52,7 @@ export function FeaturedProperties() {
               Featured Properties
             </h2>
             <p className="text-grey-60 text-lg font-medium leading-[1.5]">
-              Explore our handpicked selection of featured properties. Each listing offers a glimpse into exceptional homes and investments available through Estatein. Click "View Details" for more information.
+              Explore our handpicked selection of featured properties. Each listing offers a glimpse into exceptional homes and investments available through Estatein. Click &quot;View Details&quot; for more information.
             </p>
           </ScrollTriggerAnimation>
 
